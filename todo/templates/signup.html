@@ -1,0 +1,36 @@
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+</head>
+<body>
+    <div class="signup-login">
+        <div class="signup-box">
+            <form method="post">
+                {% csrf_token %}
+                <div class="heading">
+                    Signup
+                </div>
+
+                <div class="line"></div>
+                <div class="field">
+                    <b>Username</b><br>
+                    <input type="text" required class="inp" placeholder="Username" name="username"><br>
+                    <input type="email" required class="inp" placeholder="Email" name="email"><br>
+                    <input type="password" required class="inp" placeholder="Password" name="password"><br>
+                    <input type="submit" class="submit-button" value="Signup"><br>
+                    <div style="margin-top:15px;"><br>
+                        <b>Already have an account?</b><br>
+                        <a class="anc" href="/login">Login</a><br>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+</body>
+</html>
